@@ -4,7 +4,7 @@
 var DASHBOARD_DATA = {
   "summary": {
     "toolsInProduction": 24,
-    "totalProjects": 35,
+    "totalProjects": 36,
     "categories": 6,
     "maxReduction": 96
   },
@@ -958,6 +958,26 @@ var DASHBOARD_DATA = {
           "部署で共有しているExcelマクロの置き換え",
           "担当交代のある業務の引継ぎ対策"
         ]
+      }
+    },
+    {
+      "name": "給与計算の自動化（医療法人）",
+      "nameEn": "Payroll Automation (Medical Corporation)",
+      "category": "document",
+      "status": "building",
+      "description": "医療法人のお客様の毎月の給与計算（勤怠の転記・有給の集計・MF給与への入力・給与明細の作成）の手作業を減らす",
+      "detail": {
+        "overview": "毎月20日ごろ届く勤怠表から給与計算までの流れを聞き取り、自動化できる工程を見極める（調査中）",
+        "background": "作業担当と確認担当の2人で毎月約3時間かかっている（工数表より暫定）",
+        "tools": [
+          "未定"
+        ],
+        "impact": {
+          "before": "",
+          "after": "",
+          "savedTime": ""
+        },
+        "usecases": []
       }
     }
   ]
